@@ -8,3 +8,6 @@ tmp/**/*.png
 practice/**/*.png
 
 __pycache__/
+
+# 종합과제 답안 (교수용)
+lecture/*답안*
